@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Private Blog</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+<div class="login" id="loginPage">
+
+  <div class="floating-leaf leaf1"></div>
+  <div class="floating-leaf leaf2"></div>
+  <div class="floating-leaf leaf3"></div>
+
+  <div class="card">
+
+    <h1 class="main-title">🌿 Secret Garden</h1>
+
+    <p class="subtitle">
+      A quiet place for thoughts meant only for trusted souls
+    </p>
+
+    <input
+      type="text"
+      id="name"
+      placeholder="Enter your name">
+
+    <input
+      type="password"
+      id="password"
+      placeholder="Enter password">
+
+    <button onclick="login()">
+      Enter Garden
+    </button>
+
+    <p id="error"></p>
+
+    <small class="bottom-text">
+      Protected • Personal • Private
+    </small>
+
+  </div>
+
+</div>
+
+<div class="content" id="content">
+
+  <div class="top-bar">
+
+    <div>
+
+      <h2 id="welcome"></h2>
+
+      <p class="welcome-subtext">
+        Your quiet little corner of the garden 
+      </p>
+
+    </div>
+
+    <div class="action-buttons">
+
+      <button onclick="toggleDarkMode()">🌙 Theme</button>
+
+      <button onclick="logout()">Leave Garden</button>
+
+    </div>
+
+  </div>
+
+
+  <div class="card post-creator-card" id="postCreator">
+
+    <h3>🍃 Create a New Memory</h3>
+
+    <input
+      type="text"
+      id="title"
+      placeholder="Give this memory a title">
+
+    <textarea
+      id="postText"
+      placeholder="Write what’s on your mind...">
+    </textarea>
+
+    <input
+  type="text"
+  id="allowedUsers"
+  placeholder="Who can read this?">
+
+    <button onclick="addPost()">
+      Plant Memory 🌿
+    </button>
+
+  </div>
+
+
+  <h2 class="memory-title">
+     Shared Memories
+  </h2>
+
+  <div class="posts" id="posts"></div>
+
+</div>
+
+<!-- NOTE POPUP -->
+
+<div id="noteModal" class="modal">
+
+  <div class="modal-content">
+
+    <span class="close-modal"
+          onclick="closePost()">
+
+          ✖
+
+    </span>
+
+    <h2 id="modalTitle"></h2>
+
+    <p id="modalText"></p>
+
+  </div>
+
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

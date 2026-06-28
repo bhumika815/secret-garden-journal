@@ -1,0 +1,422 @@
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background: linear-gradient(135deg,#dfeee3,#bfd8c0,#a8c5a5);
+    min-height:100vh;
+    color:#2f4633;
+    transition:0.4s;
+}
+
+/* LOGIN PAGE */
+
+.login{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    position:relative;
+    overflow:hidden;
+}
+
+/* FLOATING DECORATION */
+
+.floating-leaf{
+    position:absolute;
+    border-radius:50%;
+    opacity:0.25;
+    animation: float 8s infinite ease-in-out;
+}
+
+.leaf1{
+    width:220px;
+    height:220px;
+    background:#9cc9a4;
+    top:8%;
+    left:10%;
+}
+
+.leaf2{
+    width:180px;
+    height:180px;
+    background:#c8dfb8;
+    right:12%;
+    top:20%;
+}
+
+.leaf3{
+    width:260px;
+    height:260px;
+    background:#b7d3ae;
+    bottom:10%;
+    left:25%;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-20px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+/* CARD */
+
+.card{
+    width:420px;
+    background:rgba(255,255,255,0.75);
+    backdrop-filter:blur(10px);
+    padding:40px;
+    border-radius:28px;
+    box-shadow:0 10px 35px rgba(0,0,0,0.08);
+    text-align:center;
+    position:relative;
+    z-index:10;
+}
+
+/* TITLE */
+
+.main-title{
+    margin:0;
+    font-size:36px;
+    color:#355b3d;
+    font-weight:600;
+}
+
+.subtitle{
+    margin-top:15px;
+    margin-bottom:25px;
+    color:#607864;
+    line-height:1.6;
+    font-size:14px;
+}
+
+/* INPUTS */
+
+input,
+textarea{
+    width:85%;
+    padding:14px;
+    margin:10px 0;
+    border:none;
+    border-radius:14px;
+    background:#f6faf6;
+    font-size:15px;
+    outline:none;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* BUTTON */
+
+button{
+    width:92%;
+    padding:14px;
+    margin-top:15px;
+    border:none;
+    border-radius:14px;
+    background:#4f7b57;
+    color:white;
+    font-size:15px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+    background:#406747;
+}
+
+/* SMALL TEXT */
+
+.bottom-text{
+    display:block;
+    margin-top:20px;
+    color:#6b806f;
+}
+
+/* ERROR */
+
+#error{
+    color:#b44747;
+    margin-top:12px;
+}
+
+/* MAIN PAGE */
+
+.content{
+    display:none;
+    padding:30px;
+    min-height:100vh;
+}
+
+/* TOP BAR */
+
+.top-bar{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+/* POSTS */
+
+.posts{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    width:100%;
+    margin-top:30px;
+}
+
+.post-card{
+    background:#f8fbf7;
+    padding:25px;
+    border-radius:22px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.05);
+    transition:0.3s;
+}
+
+.post-card:hover{
+    transform:translateY(-4px);
+}
+
+/* DARK MODE */
+
+.dark{
+    background:linear-gradient(135deg,#203223,#2b3f30);
+    color:white;
+}
+
+.dark .card{
+    background:#2f4333;
+    color:white;
+}
+
+.dark .post-card{
+    background:#3b5140;
+}
+
+
+
+
+/* DASHBOARD IMPROVEMENTS */
+
+.welcome-subtext{
+    margin-top:-10px;
+    color:#6c846f;
+    font-size:14px;
+}
+
+.action-buttons{
+    display:flex;
+    gap:12px;
+}
+
+.action-buttons button{
+    width:auto;
+    padding:12px 18px;
+}
+
+/* POST CREATOR */
+
+.post-creator-card{
+    width:500px;
+    margin:auto;
+    margin-top:10px;
+}
+
+.post-creator-card h3{
+    color:#436348;
+    margin-bottom:20px;
+}
+
+/* MEMORY TITLE */
+
+.memory-title{
+    margin-top:50px;
+    margin-bottom:20px;
+    color:#355b3d;
+    font-weight:500;
+}
+
+/* POST CARDS */
+
+.post-card h4{
+    margin-top:0;
+    color:#355b3d;
+}
+
+.post-card small{
+    color:#75877a;
+}
+
+/* TEXTAREA */
+
+textarea{
+    min-height:120px;
+}
+
+/* BETTER CONTENT LAYOUT */
+
+.content{
+    display:none;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+    .card{
+        width:85%;
+        padding:25px;
+    }
+
+    .post-creator-card{
+        width:85%;
+    }
+
+    .top-bar{
+        flex-direction:column;
+        gap:20px;
+        text-align:center;
+    }
+
+}
+
+
+/* ========================= */
+/* NOTE MODAL */
+/* ========================= */
+
+.modal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(32,50,35,0.45);
+    backdrop-filter:blur(6px);
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+}
+
+/* POPUP BOX */
+
+.modal-content{
+    width:55%;
+    max-width:700px;
+    max-height:70vh;
+
+    background:#f8fbf5;
+    padding:35px;
+    border-radius:28px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,0.12);
+
+    overflow-y:auto;
+
+    position:relative;
+
+    animation: popIn 0.35s ease;
+}
+
+/* TITLE */
+
+#modalTitle{
+    margin-top:0;
+    color:#355b3d;
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+/* FULL NOTE TEXT */
+
+#modalText{
+    line-height:1.9;
+    color:#445247;
+    white-space:pre-wrap;
+    text-align:left;
+}
+
+/* CLOSE BUTTON */
+
+.close-modal{
+    position:absolute;
+    right:20px;
+    top:15px;
+
+    cursor:pointer;
+
+    font-size:22px;
+
+    color:#54715a;
+
+    transition:0.2s;
+}
+
+.close-modal:hover{
+    transform:scale(1.15);
+}
+
+/* OPEN BUTTON INSIDE CARDS */
+
+.post-card button{
+    width:100%;
+    margin-top:12px;
+}
+
+/* SMALL PREVIEW */
+
+.preview-text{
+    min-height:60px;
+    line-height:1.6;
+    color:#5f7163;
+}
+
+/* CARD FIXED HEIGHT */
+
+.post-card{
+    min-height:280px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+}
+
+/* POPUP ANIMATION */
+
+@keyframes popIn{
+
+    from{
+        opacity:0;
+        transform:scale(0.9);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+    .modal-content{
+        width:85%;
+        padding:25px;
+    }
+
+}
